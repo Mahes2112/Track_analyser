@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads / generated outputs
+uploads/
+results/
+output/
+
+# Virtual env
+venv/
+
+# Node
+node_modules/
+
+# Next.js build
+.next/
+dist/
+
+# Environment files
+.env
+.env.local
+
+# OS junk
+Thumbs.db
+.DS_Store
